@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+Dataset/
+notebook-runs/
+*.parquet
+*.npz
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.pyc
+.env
