@@ -1,0 +1,13 @@
+source,k,class_weight,C,features,train_positions,val_positions,iterations,accuracy,macro_f1,draw_f1,draw_positions,predicted_draws,selected_by,rank,model,file,backbone,kernel_size,training_loss,head,restored_on,selected_epoch,cross_entropy,pick
+master_1,0,balanced,0.1,907.0,1032.0,132.0,77.0,0.4015151515151515,0.3939860913545124,0.3508771929824561,30.0,27.0,draw_f1,1,Logistic,models/001_Logistic_master_1_draw_f1.joblib,,,,,,,,
+master_1,0,balanced,0.1,907.0,1032.0,132.0,77.0,0.4015151515151515,0.3939860913545124,0.3508771929824561,30.0,27.0,macro_f1,1,Logistic,models/001_Logistic_master_1_draw_f1.joblib,,,,,,,,
+normal_1,1,balanced,1.0,1803.0,624.0,84.0,149.0,0.35714285714285715,0.37267930427985146,0.42857142857142855,6.0,8.0,draw_f1,1,Logistic,models/002_Logistic_normal_1_draw_f1.joblib,,,,,,,,
+normal_1,5,balanced,0.1,5387.0,624.0,84.0,159.0,0.44047619047619047,0.42324561403508776,0.375,6.0,10.0,macro_f1,1,Logistic,models/003_Logistic_normal_1_macro_f1.joblib,,,,,,,,
+normal_1,1,,,,,,,,0.6103942652329749,0.5333333333333333,,,macro_f1,1,CNN,models/004_CNN_normal_1_macro_f1.pt,CNN,3.0,weighted_cross_entropy,standard,macro_f1,7.0,0.7314647975422087,1.0
+normal_1,3,,,,,,,,0.4886718906972072,0.7142857142857143,,,draw_f1,1,CNN,models/005_CNN_normal_1_draw_f1.pt,CNN,5.0,weighted_cross_entropy,wide,draw_f1,12.0,0.9666053652763367,1.0
+master_1,5,,,,,,,,0.4160166518354864,0.4470588235294118,,,macro_f1,1,CNN,models/006_CNN_master_1_macro_f1.pt,CNN,5.0,weighted_cross_entropy,standard,macro_f1,3.0,1.0791588046334006,1.0
+master_1,5,,,,,,,,0.4160166518354864,0.4470588235294118,,,draw_f1,1,CNN,models/006_CNN_master_1_macro_f1.pt,CNN,5.0,weighted_cross_entropy,standard,draw_f1,3.0,1.0791588046334006,1.0
+normal_1,1,,,,,,,,0.591255917571707,0.5714285714285714,,,macro_f1,1,ResNet,models/007_ResNet_normal_1_macro_f1.pt,ResNet,5.0,weighted_cross_entropy,wide,macro_f1,11.0,0.9766356348991394,1.0
+normal_1,1,,,,,,,,0.5323608461938617,0.625,,,draw_f1,1,ResNet,models/008_ResNet_normal_1_draw_f1.pt,ResNet,5.0,weighted_cross_entropy,wide,draw_f1,12.0,1.2527118410382951,1.0
+master_1,1,,,,,,,,0.40017067759003244,0.3111111111111111,,,macro_f1,1,ResNet,models/009_ResNet_master_1_macro_f1.pt,ResNet,5.0,weighted_cross_entropy,deep,macro_f1,7.0,1.6790490981304285,1.0
+master_1,2,,,,,,,,0.2734413352970054,0.42857142857142855,,,draw_f1,1,ResNet,models/010_ResNet_master_1_draw_f1.pt,ResNet,5.0,weighted_cross_entropy,wide,draw_f1,2.0,1.1273770440708508,1.0
