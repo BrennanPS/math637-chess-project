@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "started_utc": "2026-11-29T08:40:25.679289+00:00",
+  "notebook_seconds": 28713.05,
+  "elapsed_through_export_seconds": 28714.12,
+  "base_commit": "84c2b070b70fe58204e66d2792d1e809de135a13",
+  "branch": "runs/20261129-084025Z-5172a9",
+  "repository": "https://github.com/BrennanPS/math637-chess-project.git",
+  "notebook": "project.ipynb",
+  "python": "3.13.14",
+  "failed_stage": null,
+  "error": null
+}
