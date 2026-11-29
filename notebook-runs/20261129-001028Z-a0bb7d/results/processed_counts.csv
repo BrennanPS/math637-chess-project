@@ -1,0 +1,7 @@
+source,split,accepted,blitz,rapid,removed_total,sampled_positions,draw_games
+normal_1,train,452,226,226,8,2712,23
+normal_1,val,58,29,29,0,348,3
+normal_1,test,58,29,29,0,348,3
+master_1,train,514,257,257,6,3084,75
+master_1,val,64,32,32,0,384,13
+master_1,test,64,32,32,0,384,11
