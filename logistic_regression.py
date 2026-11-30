@@ -60,7 +60,7 @@ def train_logistic_grid(
     history_sizes,
     class_weights=(None, "balanced"),
     C=1.0,
-    max_iter=2000,
+    max_iter=5000,
 ):
     run_dir = (
         Path(model_root) / "Logistic Regression" / data_version
